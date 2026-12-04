@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.qbo_tokens.json
+.pytest_cache/
+evals/resultados/
+salida_correos/
+.DS_Store
+*.egg-info/

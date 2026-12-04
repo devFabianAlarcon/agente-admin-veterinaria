@@ -1,0 +1,11 @@
+# Mismas versiones del curso (Anexo G.1) + Telegram, Supabase y pruebas.
+langchain==1.5.0
+langchain-core==1.8.0
+langchain-google-genai==4.5.0
+langgraph==1.2.22
+pydantic==2.14.4
+python-dotenv==1.2.4
+python-telegram-bot==22.5
+supabase==2.24.0
+httpx>=0.28
+pytest>=8.4
